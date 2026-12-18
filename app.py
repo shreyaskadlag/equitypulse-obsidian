@@ -6,7 +6,7 @@ st.set_page_config(
     page_title="EquityPulse — Private-Wealth Equity Intelligence",
     page_icon="✨",
     layout="wide",
-    initial_sidebar_state="collapse",
+    initial_sidebar_state="collapsed",
 )
 
 inject_theme()
